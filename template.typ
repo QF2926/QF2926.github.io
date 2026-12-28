@@ -4,7 +4,7 @@
       #html.elem("meta", attrs: (charset: "utf-8"))
       #html.elem("meta", attrs: (name: "viewport", content: "width=device-width, initial-scale=1"))
       #html.elem("title")[#title]
-      #html.elem("style")[
+      #html.elem("style", `
         body {
           max-width: 720px;
           margin: 2rem auto;
@@ -35,7 +35,7 @@
           font-size: 0.85rem;
           color: #666;
         }
-      ]
+      `.text)
     ]
     #html.elem("body")[
       #html.elem("nav")[
