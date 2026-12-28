@@ -37,8 +37,8 @@
 == 音楽制作
 #table(
   columns: (auto, auto, auto, auto),
-  table.header([公開日 / 時期], [タイトル], [名義], [備考 / リンク]),
-  [無色透名祭3], [ウナ色 - 音街ウナSV2], [Caf2], [#link("https://www.nicovideo.jp/watch/so45511835")[ニコニコ]],
+  table.header([公開日], [タイトル], [名義], [備考 / リンク]),
+  [2025-11-21], [ウナ色 - 音街ウナSV2], [Caf2], [#link("https://www.nicovideo.jp/watch/so45511835")[ニコニコ]],
   [2022-12-19], [Cherry Berry Merry（ピアノアレンジ）], [QuickFluorite], [#link("https://youtu.be/_wYLtmJm9i0")[YouTube]],
   [2022-10-26], [Dolce Biblioteca（ピアノ連弾アレンジ）], [QuickFluorite], [#link("https://youtu.be/rO5Jj9WOIAM")[YouTube]],
   [2022-10-04], [Midnight Trip（ピアノアレンジ）], [QuickFluorite], [#link("https://youtu.be/srYQh8g0CDQ")[YouTube]],
