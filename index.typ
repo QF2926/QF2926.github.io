@@ -8,5 +8,5 @@
 研究・同人活動・日記のまとめ場所です。
 
 - #link("research.html")[Research] — 研究っぽいもの
-- #link("doujin.html")[Doujin] — 同人っぽいもの
+- #link("doujin.html")[Doujin] — 同人誌・寄稿・音楽など
 - #link("diary.html")[Diary] — 日記・雑記
