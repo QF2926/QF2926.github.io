@@ -33,3 +33,17 @@
   [2025-08-16], [KIVOTLAS Vol.2], [河川敷観測所], [227号温泉郷の活動記録!～ペルセウス座流星群～],
   [2024-12-29], [Lepidolite Vol.2], [東北大学きらら同好会], [またぞろ。と見る不登校生の生活],
 )
+
+== 音楽制作
+#table(
+  columns: (auto, auto, auto, auto),
+  table.header([公開日 / 時期], [タイトル], [名義], [備考 / リンク]),
+  [無色透名祭3], [ウナ色 - 音街ウナSV2], [Caf2], [#link("https://www.nicovideo.jp/watch/so45511835")[ニコニコ]],
+  [2022-12-19], [Cherry Berry Merry（ピアノアレンジ）], [QuickFluorite], [#link("https://youtu.be/_wYLtmJm9i0")[YouTube]],
+  [2022-10-26], [Dolce Biblioteca（ピアノ連弾アレンジ）], [QuickFluorite], [#link("https://youtu.be/rO5Jj9WOIAM")[YouTube]],
+  [2022-10-04], [Midnight Trip（ピアノアレンジ）], [QuickFluorite], [#link("https://youtu.be/srYQh8g0CDQ")[YouTube]],
+  [2022-09-28], [Shooting Athletes（ピアノアレンジ）], [QuickFluorite], [#link("https://youtu.be/prPMzEirraQ")[YouTube]],
+  [2022-08-04], [Nesno wons（2台ピアノアレンジ）], [QuickFluorite], [#link("https://youtu.be/cru6xlf_rBg")[YouTube]],
+  [2022-08-01], [Usagi Flap（ピアノアレンジ）], [QuickFluorite], [#link("https://youtu.be/xHkzzb4gFqo")[YouTube]],
+  [2022-07-30], [かがやきサマーデイズ（ピアノアレンジ）], [QuickFluorite], [#link("https://youtu.be/B9DTO1x84QQ")[YouTube]],
+)
