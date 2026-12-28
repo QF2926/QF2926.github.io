@@ -21,5 +21,5 @@
 #table(
   columns: (auto, auto, auto, auto),
   table.header([時期], [発表タイトル], [学会・イベント], [備考 / リンク]),
-  [2023-03], [恒星風からはかる生命の存在可能性], [日本天文学会ジュニアセッション（2023年春季年会）], [もし天2022 Vento Stellare班 / #link("https://www.asj.or.jp/jsession/2023haru/files/23P.pdf")[予稿PDF]],
+  [2023-03], [恒星風からはかる生命の存在可能性], [日本天文学会ジュニアセッション（2023年春季年会）], [共同発表・共著（もし天2022 Vento Stellare班、4名） / #link("https://www.asj.or.jp/jsession/2023haru/files/23P.pdf")[予稿PDF]],
 )
