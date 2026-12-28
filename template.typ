@@ -12,11 +12,11 @@
       ))
       #html.elem("style", `
         body {
-          max-width: 720px;
+          max-width: 820px;
           margin: 2rem auto;
           padding: 0 1rem;
           font-family: "Noto Sans JP", sans-serif;
-          line-height: 1.7;
+          line-height: 1.75;
           color: #222;
         }
         nav {
@@ -36,6 +36,32 @@
         }
         h1, h2, h3 {
           font-weight: 700;
+          margin-top: 2rem;
+        }
+        table {
+          width: 100%;
+          border-collapse: collapse;
+          margin: 1rem 0 2rem;
+          font-size: 0.95rem;
+        }
+        th, td {
+          border-bottom: 1px solid #e0e0e0;
+          padding: 0.75rem 1rem;
+          text-align: left;
+          vertical-align: top;
+        }
+        th {
+          background-color: #f6f8fa;
+          font-weight: 700;
+          border-top: 2px solid #d0d7de;
+          border-bottom: 2px solid #d0d7de;
+          white-space: nowrap;
+        }
+        td:first-child, td:nth-child(3) {
+          white-space: nowrap;
+        }
+        tbody tr:hover {
+          background-color: #f9fafb;
         }
         footer {
           margin-top: 3rem;
