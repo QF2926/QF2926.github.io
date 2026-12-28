@@ -5,6 +5,6 @@
 
 学部3年。研究・同人活動・日記のまとめ場所です。
 
-- #link("research.html")[Research] — 研究内容・ゼミ資料など
-- #link("doujin.html")[Doujin] — 頒布物・サークル情報など
+- #link("research.html")[Research] — 研究っぽいもの
+- #link("doujin.html")[Doujin] — 同人っぽいもの
 - #link("diary.html")[Diary] — 日記・雑記
