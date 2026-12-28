@@ -4,12 +4,18 @@
       #html.elem("meta", attrs: (charset: "utf-8"))
       #html.elem("meta", attrs: (name: "viewport", content: "width=device-width, initial-scale=1"))
       #html.elem("title")[#title]
+      #html.elem("link", attrs: (rel: "preconnect", href: "https://fonts.googleapis.com"))
+      #html.elem("link", attrs: (rel: "preconnect", href: "https://fonts.gstatic.com", crossorigin: ""))
+      #html.elem("link", attrs: (
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap",
+      ))
       #html.elem("style", `
         body {
           max-width: 720px;
           margin: 2rem auto;
           padding: 0 1rem;
-          font-family: system-ui, -apple-system, sans-serif;
+          font-family: "Noto Sans JP", sans-serif;
           line-height: 1.7;
           color: #222;
         }
@@ -27,6 +33,9 @@
         }
         nav a:hover {
           text-decoration: underline;
+        }
+        h1, h2, h3 {
+          font-weight: 700;
         }
         footer {
           margin-top: 3rem;
